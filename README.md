@@ -108,6 +108,4 @@ ai-resume-analyzer/
 }
 ```
 
-## License
 
-MIT License
