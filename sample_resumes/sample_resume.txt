@@ -1,0 +1,50 @@
+John Doe
+john.doe@email.com | +1 (555) 123-4567 | LinkedIn: linkedin.com/in/johndoe | GitHub: github.com/johndoe
+
+SUMMARY
+Data Scientist and Machine Learning Engineer with 3 years of experience building AI-powered solutions.
+Passionate about NLP, deep learning, and deploying scalable ML pipelines in production environments.
+
+EDUCATION
+Bachelor of Technology in Computer Science – XYZ University (2018–2022) | GPA: 8.7/10
+
+EXPERIENCE
+
+Data Scientist – TechCorp Inc., San Francisco, CA (2022–Present)
+- Developed a customer churn prediction model using Python and scikit-learn achieving 92% accuracy
+- Built end-to-end NLP pipelines for sentiment analysis using BERT and Hugging Face Transformers
+- Deployed ML models to AWS using Docker and Kubernetes, reducing inference latency by 40%
+- Led a team of 3 interns and collaborated with cross-functional teams using Agile/Scrum methodology
+- Optimized SQL queries improving database performance by 35%
+
+Machine Learning Intern – StartupAI, Remote (2021–2022)
+- Implemented neural networks using TensorFlow and Keras for image classification tasks
+- Analyzed large datasets using Pandas, NumPy, and created visualizations with Matplotlib and Seaborn
+- Designed and deployed REST APIs for model serving using Flask
+
+SKILLS
+
+Programming Languages: Python, R, SQL, JavaScript, Bash
+Machine Learning & AI: Machine Learning, Deep Learning, NLP, Computer Vision, TensorFlow, PyTorch,
+  Keras, scikit-learn, Hugging Face Transformers, BERT, LangChain
+Cloud & DevOps: AWS, Docker, Kubernetes, Git, GitHub, CI/CD, Linux, Jenkins
+Data Tools: Pandas, NumPy, Matplotlib, Seaborn, Tableau, MySQL, PostgreSQL, MongoDB, Redis
+Soft Skills: Leadership, Communication, Problem Solving, Teamwork, Analytical Thinking
+
+PROJECTS
+
+• AI Resume Analyzer – Built an NLP-powered tool to analyze and score resumes (Python, Flask, BERT)
+  GitHub: github.com/johndoe/ai-resume-analyzer
+
+• Stock Price Predictor – LSTM neural network model with 87% directional accuracy (Python, TensorFlow)
+  GitHub: github.com/johndoe/stock-predictor
+
+• Customer Segmentation Dashboard – K-Means clustering on e-commerce data with Tableau visualization
+  GitHub: github.com/johndoe/customer-segmentation
+
+CERTIFICATIONS
+
+- AWS Certified Machine Learning Specialty (2023)
+- Deep Learning Specialization – Coursera / deeplearning.ai (2022)
+- Google Data Analytics Professional Certificate (2021)
+- Python for Data Science – IBM / Coursera (2020)
